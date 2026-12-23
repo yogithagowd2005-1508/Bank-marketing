@@ -153,4 +153,4 @@ python -m nbconvert --to notebook --execute --inplace bank_marketing_project/Ban
 python bank_marketing_project/save_model.py
 python bank_marketing_project/live_app.py
 ```
-Then open **`http://127.0.0.1:8050`** in your browser.
+Then open **https://github.com/yogithagowd2005-1508/Bank-marketing/blob/main/dashboard.html** in your browser.
