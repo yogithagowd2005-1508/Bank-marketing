@@ -1,0 +1,143 @@
+=== Scenario A (With duration) | Logistic Regression ===
+Confusion Matrix [[TN, FP], [FN, TP]]: [[7098, 210], [536, 392]]
+              precision    recall  f1-score   support
+
+          no     0.9298    0.9713    0.9501      7308
+         yes     0.6512    0.4224    0.5124       928
+
+    accuracy                         0.9094      8236
+   macro avg     0.7905    0.6968    0.7312      8236
+weighted avg     0.8984    0.9094    0.9008      8236
+
+
+=== Scenario A (With duration) | Logistic Regression (Balanced) ===
+Confusion Matrix [[TN, FP], [FN, TP]]: [[6275, 1033], [85, 843]]
+              precision    recall  f1-score   support
+
+          no     0.9866    0.8586    0.9182      7308
+         yes     0.4494    0.9084    0.6013       928
+
+    accuracy                         0.8643      8236
+   macro avg     0.7180    0.8835    0.7597      8236
+weighted avg     0.9261    0.8643    0.8825      8236
+
+
+=== Scenario A (With duration) | Decision Tree ===
+Confusion Matrix [[TN, FP], [FN, TP]]: [[7050, 258], [447, 481]]
+              precision    recall  f1-score   support
+
+          no     0.9404    0.9647    0.9524      7308
+         yes     0.6509    0.5183    0.5771       928
+
+    accuracy                         0.9144      8236
+   macro avg     0.7956    0.7415    0.7647      8236
+weighted avg     0.9078    0.9144    0.9101      8236
+
+
+=== Scenario A (With duration) | Random Forest ===
+Confusion Matrix [[TN, FP], [FN, TP]]: [[7076, 232], [469, 459]]
+              precision    recall  f1-score   support
+
+          no     0.9378    0.9683    0.9528      7308
+         yes     0.6643    0.4946    0.5670       928
+
+    accuracy                         0.9149      8236
+   macro avg     0.8010    0.7314    0.7599      8236
+weighted avg     0.9070    0.9149    0.9093      8236
+
+
+=== Scenario A (With duration) | Random Forest (Balanced) ===
+Confusion Matrix [[TN, FP], [FN, TP]]: [[6803, 505], [253, 675]]
+              precision    recall  f1-score   support
+
+          no     0.9641    0.9309    0.9472      7308
+         yes     0.5720    0.7274    0.6404       928
+
+    accuracy                         0.9080      8236
+   macro avg     0.7681    0.8291    0.7938      8236
+weighted avg     0.9200    0.9080    0.9127      8236
+
+
+=== Scenario A (With duration) | Gradient Boosting ===
+Confusion Matrix [[TN, FP], [FN, TP]]: [[7041, 267], [409, 519]]
+              precision    recall  f1-score   support
+
+          no     0.9451    0.9635    0.9542      7308
+         yes     0.6603    0.5593    0.6056       928
+
+    accuracy                         0.9179      8236
+   macro avg     0.8027    0.7614    0.7799      8236
+weighted avg     0.9130    0.9179    0.9149      8236
+
+
+=== Scenario B (Without duration) | Logistic Regression ===
+Confusion Matrix [[TN, FP], [FN, TP]]: [[7203, 105], [733, 195]]
+              precision    recall  f1-score   support
+
+          no     0.9076    0.9856    0.9450      7308
+         yes     0.6500    0.2101    0.3176       928
+
+    accuracy                         0.8983      8236
+   macro avg     0.7788    0.5979    0.6313      8236
+weighted avg     0.8786    0.8983    0.8743      8236
+
+
+=== Scenario B (Without duration) | Logistic Regression (Balanced) ===
+Confusion Matrix [[TN, FP], [FN, TP]]: [[6241, 1067], [329, 599]]
+              precision    recall  f1-score   support
+
+          no     0.9499    0.8540    0.8994      7308
+         yes     0.3595    0.6455    0.4618       928
+
+    accuracy                         0.8305      8236
+   macro avg     0.6547    0.7497    0.6806      8236
+weighted avg     0.8834    0.8305    0.8501      8236
+
+
+=== Scenario B (Without duration) | Decision Tree ===
+Confusion Matrix [[TN, FP], [FN, TP]]: [[7193, 115], [708, 220]]
+              precision    recall  f1-score   support
+
+          no     0.9104    0.9843    0.9459      7308
+         yes     0.6567    0.2371    0.3484       928
+
+    accuracy                         0.9001      8236
+   macro avg     0.7836    0.6107    0.6471      8236
+weighted avg     0.8818    0.9001    0.8786      8236
+
+
+=== Scenario B (Without duration) | Random Forest ===
+Confusion Matrix [[TN, FP], [FN, TP]]: [[7095, 213], [663, 265]]
+              precision    recall  f1-score   support
+
+          no     0.9145    0.9709    0.9419      7308
+         yes     0.5544    0.2856    0.3770       928
+
+    accuracy                         0.8936      8236
+   macro avg     0.7345    0.6282    0.6594      8236
+weighted avg     0.8740    0.8936    0.8782      8236
+
+
+=== Scenario B (Without duration) | Random Forest (Balanced) ===
+Confusion Matrix [[TN, FP], [FN, TP]]: [[6769, 539], [494, 434]]
+              precision    recall  f1-score   support
+
+          no     0.9320    0.9262    0.9291      7308
+         yes     0.4460    0.4677    0.4566       928
+
+    accuracy                         0.8746      8236
+   macro avg     0.6890    0.6970    0.6929      8236
+weighted avg     0.8772    0.8746    0.8759      8236
+
+
+=== Scenario B (Without duration) | Gradient Boosting ===
+Confusion Matrix [[TN, FP], [FN, TP]]: [[7190, 118], [710, 218]]
+              precision    recall  f1-score   support
+
+          no     0.9101    0.9839    0.9456      7308
+         yes     0.6488    0.2349    0.3449       928
+
+    accuracy                         0.8995      8236
+   macro avg     0.7795    0.6094    0.6452      8236
+weighted avg     0.8807    0.8995    0.8779      8236
+

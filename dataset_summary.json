@@ -1,0 +1,306 @@
+{
+  "data_summary": {
+    "source_file": "C:\\Users\\yyogi\\OneDrive\\Desktop\\ck\\bankmarketing.csv",
+    "raw_shape": [
+      41188,
+      21
+    ],
+    "clean_shape": [
+      41176,
+      23
+    ],
+    "missing_nan_count": 0,
+    "duplicates_removed": 12,
+    "unknown_counts": {
+      "job": {
+        "count": 330,
+        "pct": 0.8
+      },
+      "marital": {
+        "count": 80,
+        "pct": 0.19
+      },
+      "education": {
+        "count": 1731,
+        "pct": 4.2
+      },
+      "default": {
+        "count": 8597,
+        "pct": 20.87
+      },
+      "housing": {
+        "count": 990,
+        "pct": 2.4
+      },
+      "loan": {
+        "count": 990,
+        "pct": 2.4
+      }
+    },
+    "target_counts": {
+      "no": 36537,
+      "yes": 4639
+    },
+    "target_pct": {
+      "no": 88.73,
+      "yes": 11.27
+    }
+  },
+  "eda_summary": {
+    "duration_by_target_sec": {
+      "no": {
+        "mean": 220.87,
+        "median": 164.0
+      },
+      "yes": {
+        "mean": 553.26,
+        "median": 449.0
+      }
+    },
+    "age_by_target_years": {
+      "no": {
+        "mean": 39.91,
+        "median": 38.0
+      },
+      "yes": {
+        "mean": 40.91,
+        "median": 37.0
+      }
+    },
+    "target_correlations": {
+      "duration": 0.4053,
+      "nr.employed": -0.3547,
+      "pdays": -0.3249,
+      "previously_contacted": 0.3249,
+      "euribor3m": -0.3077,
+      "emp.var.rate": -0.2983,
+      "previous": 0.2302,
+      "cons.price.idx": -0.1361,
+      "campaign": -0.0664,
+      "cons.conf.idx": 0.0548,
+      "age": 0.0304
+    },
+    "top_months_by_rate": {
+      "mar": {
+        "total": 546,
+        "subscribed": 276,
+        "rate_pct": 50.55
+      },
+      "dec": {
+        "total": 182,
+        "subscribed": 89,
+        "rate_pct": 48.9
+      },
+      "sep": {
+        "total": 570,
+        "subscribed": 256,
+        "rate_pct": 44.91
+      },
+      "oct": {
+        "total": 717,
+        "subscribed": 315,
+        "rate_pct": 43.93
+      }
+    },
+    "top_months_by_volume": {
+      "may": {
+        "total": 13767,
+        "subscribed": 886,
+        "rate_pct": 6.44
+      },
+      "jul": {
+        "total": 7169,
+        "subscribed": 648,
+        "rate_pct": 9.04
+      },
+      "aug": {
+        "total": 6176,
+        "subscribed": 655,
+        "rate_pct": 10.61
+      }
+    },
+    "top_months_by_subscriptions": {
+      "may": {
+        "total": 13767,
+        "subscribed": 886,
+        "rate_pct": 6.44
+      },
+      "aug": {
+        "total": 6176,
+        "subscribed": 655,
+        "rate_pct": 10.61
+      },
+      "jul": {
+        "total": 7169,
+        "subscribed": 648,
+        "rate_pct": 9.04
+      }
+    },
+    "poutcome_stats": {
+      "success": {
+        "total": 1373,
+        "subscribed": 894,
+        "rate_pct": 65.11
+      },
+      "failure": {
+        "total": 4252,
+        "subscribed": 605,
+        "rate_pct": 14.23
+      },
+      "nonexistent": {
+        "total": 35551,
+        "subscribed": 3140,
+        "rate_pct": 8.83
+      }
+    },
+    "contact_stats": {
+      "cellular": {
+        "total": 26135,
+        "subscribed": 3852,
+        "rate_pct": 14.74
+      },
+      "telephone": {
+        "total": 15041,
+        "subscribed": 787,
+        "rate_pct": 5.23
+      }
+    }
+  },
+  "best_with_duration_by_f1": {
+    "Model": "Random Forest (Balanced)",
+    "Accuracy": 0.908,
+    "Precision": 0.572,
+    "Recall": 0.7274,
+    "F1-Score": 0.6404,
+    "ROC-AUC": 0.9474,
+    "PR-AUC": 0.6563
+  },
+  "best_with_duration_by_auc": {
+    "Model": "Gradient Boosting",
+    "Accuracy": 0.9179,
+    "Precision": 0.6603,
+    "Recall": 0.5593,
+    "F1-Score": 0.6056,
+    "ROC-AUC": 0.95,
+    "PR-AUC": 0.6608
+  },
+  "best_without_duration_by_f1": {
+    "Model": "Logistic Regression (Balanced)",
+    "Accuracy": 0.8305,
+    "Precision": 0.3595,
+    "Recall": 0.6455,
+    "F1-Score": 0.4618,
+    "ROC-AUC": 0.8003,
+    "PR-AUC": 0.4462
+  },
+  "best_without_duration_by_auc": {
+    "Model": "Gradient Boosting",
+    "Accuracy": 0.8995,
+    "Precision": 0.6488,
+    "Recall": 0.2349,
+    "F1-Score": 0.3449,
+    "ROC-AUC": 0.8089,
+    "PR-AUC": 0.4774
+  },
+  "top_10_features_with_duration": [
+    {
+      "Feature": "duration",
+      "Importance": 0.28336
+    },
+    {
+      "Feature": "euribor3m",
+      "Importance": 0.08899
+    },
+    {
+      "Feature": "age",
+      "Importance": 0.07892
+    },
+    {
+      "Feature": "nr.employed",
+      "Importance": 0.04988
+    },
+    {
+      "Feature": "campaign",
+      "Importance": 0.03829
+    },
+    {
+      "Feature": "cons.conf.idx",
+      "Importance": 0.02566
+    },
+    {
+      "Feature": "cons.price.idx",
+      "Importance": 0.02404
+    },
+    {
+      "Feature": "pdays",
+      "Importance": 0.02286
+    },
+    {
+      "Feature": "previously_contacted",
+      "Importance": 0.02283
+    },
+    {
+      "Feature": "emp.var.rate",
+      "Importance": 0.01983
+    }
+  ],
+  "top_10_features_without_duration": [
+    {
+      "Feature": "age",
+      "Importance": 0.15796
+    },
+    {
+      "Feature": "euribor3m",
+      "Importance": 0.11438
+    },
+    {
+      "Feature": "campaign",
+      "Importance": 0.08135
+    },
+    {
+      "Feature": "nr.employed",
+      "Importance": 0.04939
+    },
+    {
+      "Feature": "pdays",
+      "Importance": 0.0281
+    },
+    {
+      "Feature": "cons.conf.idx",
+      "Importance": 0.02406
+    },
+    {
+      "Feature": "cons.price.idx",
+      "Importance": 0.02394
+    },
+    {
+      "Feature": "housing_yes",
+      "Importance": 0.02058
+    },
+    {
+      "Feature": "housing_no",
+      "Importance": 0.02052
+    },
+    {
+      "Feature": "emp.var.rate",
+      "Importance": 0.01978
+    }
+  ],
+  "sample_precall_predictions": [
+    {
+      "profile": "Student, cellular, Mar, prior success, low euribor",
+      "prob_subscribe_pct": 97.62,
+      "predicted_class": "yes"
+    },
+    {
+      "profile": "Blue-collar, telephone, May, no prior contact, high euribor",
+      "prob_subscribe_pct": 13.91,
+      "predicted_class": "no"
+    },
+    {
+      "profile": "Retired, cellular, Oct, no prior contact, low euribor",
+      "prob_subscribe_pct": 91.56,
+      "predicted_class": "yes"
+    }
+  ]
+}
