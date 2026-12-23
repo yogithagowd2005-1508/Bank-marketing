@@ -112,7 +112,7 @@ Evaluated on a stratified 80/20 test set (`random_state=42`):
 
 | Target Distribution | EDA Conversion Rates |
 |---|---|
-| ![Target Distribution](outputs/01_target_distribution.png) | ![EDA Conversion Rates](outputs/03_eda_conversion_rates.png) |
+| https://github.com/yogithagowd2005-1508/Bank-marketing/blob/main/01_target_distribution.png | ![EDA Conversion Rates](outputs/03_eda_conversion_rates.png) |
 
 | Model Comparison | ROC Curves |
 |---|---|
