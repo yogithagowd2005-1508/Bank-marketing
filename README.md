@@ -116,7 +116,7 @@ Evaluated on a stratified 80/20 test set (`random_state=42`):
 
 | Model Comparison | ROC Curves |
 |---|---|
-| https://github.com/yogithagowd2005-1508/Bank-marketing/blob/main/05_model_comparison.png| ![ROC Curves](outputs/07_roc_curves.png) |
+| https://github.com/yogithagowd2005-1508/Bank-marketing/blob/main/05_model_comparison.png| https://github.com/yogithagowd2005-1508/Bank-marketing/blob/main/07_roc_curves.png|
 
 ---
 
