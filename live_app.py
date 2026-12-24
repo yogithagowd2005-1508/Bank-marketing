@@ -13,7 +13,7 @@ import pandas as pd
 
 BASE_DIR = Path(__file__).resolve().parent
 OUTPUT_DIR = BASE_DIR / "outputs"
-HTML_PATH = BASE_DIR / "dashboard.html"
+HTML_PATH = BASE_DIR / "index.html"
 MODEL_PATH = OUTPUT_DIR / "precall_model.joblib"
 PORT = 8050
 
@@ -52,13 +52,18 @@ class DashboardHandler(BaseHTTPRequestHandler):
 
     def do_GET(self) -> None:
         path = self.path.split("?")[0]
-        if path in ("/", "/index.html"):
+        if path in ("/", "/index.html", "/dashboard.html"):
             content = HTML_PATH.read_bytes()
             self.send_response(200)
             self.send_header("Content-Type", "text/html; charset=utf-8")
             self.send_header("Content-Length", str(len(content)))
             self.end_headers()
             self.wfile.write(content)
+            return
+
+        if path == "/favicon.ico":
+            self.send_response(204)
+            self.end_headers()
             return
 
         if path == "/api/dashboard":

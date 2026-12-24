@@ -325,7 +325,30 @@ print("\\n=== Scenario B: Without `duration` (Realistic Pre-Call Targeting) ==="
 display(metrics_without)"""
     ))
 
-    cells.append(nbf.v4.new_markdown_cell("## 5. Model Diagnostics: Confusion Matrices, ROC Curves & Feature Importances"))
+    cells.append(nbf.v4.new_markdown_cell("## 5. Model Diagnostics: Metric Comparison, Confusion Matrices, ROC Curves & Feature Importances"))
+    cells.append(nbf.v4.new_code_cell(
+        """fig, axes = plt.subplots(1, 2, figsize=(15, 6.2), sharey=True)
+for ax, df_m, title in [
+    (axes[0], metrics_with, "Scenario A: With duration (Full Benchmark)"),
+    (axes[1], metrics_without, "Scenario B: Without duration (Pre-Call Realistic)"),
+]:
+    melted = df_m.melt(
+        id_vars="Model",
+        value_vars=["Accuracy", "Precision", "Recall", "F1-Score", "ROC-AUC"],
+        var_name="Metric",
+        value_name="Score",
+    )
+    sns.barplot(data=melted, y="Model", x="Score", hue="Metric", ax=ax)
+    ax.set_title(title, fontweight="bold")
+    ax.set_xlim(0, 1.02)
+    ax.set_ylabel("")
+    ax.get_legend().remove()
+handles, labels = axes[0].get_legend_handles_labels()
+fig.legend(handles, labels, loc="lower center", ncol=5, frameon=True, bbox_to_anchor=(0.54, -0.02))
+fig.suptitle("Classification Model Performance Comparison (Stratified 80/20 Test Set)", fontsize=13, fontweight="bold", y=1.01)
+fig.tight_layout(rect=[0, 0.04, 1, 0.98])
+plt.show()"""
+    ))
     cells.append(nbf.v4.new_code_cell(
         """best_a = metrics_with.iloc[0]["Model"]
 best_b = metrics_without.iloc[0]["Model"]

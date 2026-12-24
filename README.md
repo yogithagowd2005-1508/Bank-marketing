@@ -21,12 +21,17 @@ An end-to-end machine learning and interactive web dashboard project that analyz
 
 ```text
 bank_marketing_project/
+├── index.html                       # Vercel-ready static dashboard (client-side live ML)
+├── dashboard.html                   # Synced copy of index.html for backward compatibility
+├── vercel.json                      # Vercel static deployment config
+├── export_static_bundle.py          # Exports exact sklearn weights + data for static hosting
 ├── bank_marketing_analysis.py       # End-to-end EDA, training & evaluation pipeline
 ├── build_notebook.py                # Generates Bank_Marketing_Project.ipynb
-├── Bank_Marketing_Project.ipynb     # Fully executed notebook (14 cells, 7 plots)
-├── save_model.py                    # Saves pre-call model artifact for live scoring
-├── live_app.py                      # Local HTTP server & /api/predict endpoint
-├── dashboard.html                   # Interactive dashboard UI (no external CDNs)
+├── Bank_Marketing_Project.ipynb     # Fully executed notebook (all 8 plots inline)
+├── save_model.py                    # Saves pre-call model artifact (precall_model.joblib)
+├── live_app.py                      # Optional local HTTP server & /api/predict endpoint
+├── requirements.txt                 # Python dependencies
+├── .gitignore
 ├── README.md                        # Project documentation
 └── outputs/
     ├── 01_target_distribution.png
@@ -38,6 +43,7 @@ bank_marketing_project/
     ├── 07_roc_curves.png
     ├── 08_feature_importance.png
     ├── precall_model.joblib
+    ├── static_bundle.json
     ├── monthly_conversion.csv
     ├── job_conversion.csv
     ├── model_metrics_with_duration.csv
@@ -108,15 +114,33 @@ Evaluated on a stratified 80/20 test set (`random_state=42`):
 
 ---
 
-## Visual Outputs
+## Final Visual Outputs (All 8 Generated Figures)
 
-| Target Distribution | EDA Conversion Rates |
+| 1. Target Distribution | 2. Numerical Correlation Matrix |
 |---|---|
-| https://github.com/yogithagowd2005-1508/Bank-marketing/blob/main/01_target_distribution.png | https://github.com/yogithagowd2005-1508/Bank-marketing/blob/main/03_eda_conversion_rates.png |
+| ![Target Distribution](outputs/01_target_distribution.png) | ![Correlation Matrix](outputs/02_correlation_matrix.png) |
 
-| Model Comparison | ROC Curves |
+| 3. EDA Conversion Rates | 4. Call Duration & Age Analysis |
 |---|---|
-| https://github.com/yogithagowd2005-1508/Bank-marketing/blob/main/05_model_comparison.png| https://github.com/yogithagowd2005-1508/Bank-marketing/blob/main/07_roc_curves.png|
+| ![EDA Conversion Rates](outputs/03_eda_conversion_rates.png) | ![Duration and Age Analysis](outputs/04_duration_and_age_analysis.png) |
+
+| 5. Model Performance Comparison | 6. Confusion Matrices |
+|---|---|
+| ![Model Comparison](outputs/05_model_comparison.png) | ![Confusion Matrices](outputs/06_confusion_matrices.png) |
+
+| 7. ROC Curves | 8. Top 15 Feature Importances |
+|---|---|
+| ![ROC Curves](outputs/07_roc_curves.png) | ![Feature Importance](outputs/08_feature_importance.png) |
+
+---
+
+## Deploying to Vercel
+
+The dashboard (`index.html`) is **100% static** — all dataset summaries, chart references (`outputs/*.png`), and the exact fitted `Logistic Regression (Balanced)` weights (`StandardScaler` + `OneHotEncoder` + coefficients) are bundled directly into `index.html`, so **live predictions run right in the browser with no Python backend required**.
+
+- **If deploying the repository root**: `vercel.json` sets `"outputDirectory": "bank_marketing_project"`.
+- **If deploying with Root Directory = `bank_marketing_project`**: Vercel serves `index.html` and `outputs/*.png` directly (`bank_marketing_project/vercel.json`).
+- **Make sure to commit** `index.html`, `vercel.json`, and the entire `outputs/` folder (including all 8 `.png` images).
 
 ---
 
@@ -153,4 +177,4 @@ python -m nbconvert --to notebook --execute --inplace bank_marketing_project/Ban
 python bank_marketing_project/save_model.py
 python bank_marketing_project/live_app.py
 ```
-Then open **https://github.com/yogithagowd2005-1508/Bank-marketing/blob/main/dashboard.html** in your browser.
+Then open **`http://127.0.0.1:8050`** in your browser.
