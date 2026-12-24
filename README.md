@@ -118,19 +118,19 @@ Evaluated on a stratified 80/20 test set (`random_state=42`):
 
 | 1. Target Distribution | 2. Numerical Correlation Matrix |
 |---|---|
-| ![Target Distribution](outputs/01_target_distribution.png) | ![Correlation Matrix](outputs/02_correlation_matrix.png) |
+| https://github.com/yogithagowd2005-1508/Bank-marketing/blob/main/01_target_distribution.png | https://github.com/yogithagowd2005-1508/Bank-marketing/blob/main/02_correlation_matrix.png |
 
 | 3. EDA Conversion Rates | 4. Call Duration & Age Analysis |
 |---|---|
-| ![EDA Conversion Rates](outputs/03_eda_conversion_rates.png) | ![Duration and Age Analysis](outputs/04_duration_and_age_analysis.png) |
+| https://github.com/yogithagowd2005-1508/Bank-marketing/blob/main/03_eda_conversion_rates.png|  https://github.com/yogithagowd2005-1508/Bank-marketing/blob/main/04_duration_and_age_analysis.png|
 
 | 5. Model Performance Comparison | 6. Confusion Matrices |
 |---|---|
-| ![Model Comparison](outputs/05_model_comparison.png) | ![Confusion Matrices](outputs/06_confusion_matrices.png) |
+| https://github.com/yogithagowd2005-1508/Bank-marketing/blob/main/05_model_comparison.png | https://github.com/yogithagowd2005-1508/Bank-marketing/blob/main/06_confusion_matrices.png  |
 
 | 7. ROC Curves | 8. Top 15 Feature Importances |
 |---|---|
-| ![ROC Curves](outputs/07_roc_curves.png) | ![Feature Importance](outputs/08_feature_importance.png) |
+| https://github.com/yogithagowd2005-1508/Bank-marketing/blob/main/07_roc_curves.png | https://github.com/yogithagowd2005-1508/Bank-marketing/blob/main/08_feature_importance.png |
 
 ---
 
