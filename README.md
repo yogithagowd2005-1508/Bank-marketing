@@ -115,7 +115,8 @@ Evaluated on a stratified 80/20 test set (`random_state=42`):
 ---
 
 ## Final Visual Outputs (All 8 Generated Figures)
-
+Index :
+https://github.com/yogithagowd2005-1508/Bank-marketing/blob/main/index.html
 | 1. Target Distribution | 2. Numerical Correlation Matrix |
 |---|---|
 | https://github.com/yogithagowd2005-1508/Bank-marketing/blob/main/01_target_distribution.png | https://github.com/yogithagowd2005-1508/Bank-marketing/blob/main/02_correlation_matrix.png |
